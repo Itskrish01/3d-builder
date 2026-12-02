@@ -1,10 +1,12 @@
 # Grass Painter
 
-A browser world builder for people who have never opened a 3D tool. Shape the
-ground, plant grass on it, put things on top.
+A side project of mine (the repo is `3d-builder`): a 3D world builder that runs
+in the browser. You shape the ground, plant grass on it and put models on top.
+I wanted it to be usable by someone who has never opened a 3D tool, so most of
+the work went into keeping the controls simple.
 
-React + Vite for the chrome, a hand-written WebGL engine on top of three.js for
-the world.
+React + Vite for the UI, and my own rendering code on top of three.js for the
+world.
 
 ```bash
 npm install
